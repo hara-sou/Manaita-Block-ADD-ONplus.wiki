@@ -26,6 +26,7 @@ v1.21.120～<br>
 
 ## 関連リンク
 [クラフターズコロニー](https://minecraft-mcworld.com/104208/)
+[アドオン用Discord](https://discord.gg/tEaYFt8gHK)
 
 [開発者 X](https://x.com/harasou6)<br>
 [開発者 YouTube](http://www.youtube.com/@%E6%99%B4%E3%82%89%E3%81%9D%E3%81%86)<br>

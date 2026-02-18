@@ -9,7 +9,6 @@
 ## アドオンの概要
 * [まな板ブロックの使い方](https://github.com/hara-sou/Manaita-Block-ADD-ON/wiki/%E3%81%BE%E3%81%AA%E6%9D%BF%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
 * [追加アイテム一覧](https://github.com/hara-sou/Manaita-Block-ADD-ON/wiki/%E8%BF%BD%E5%8A%A0%E3%82%A2%E3%82%A4%E3%83%86%E3%83%A0%E4%B8%80%E8%A6%A7)
-* [バグ一覧](https://github.com/hara-sou/Manaita-Block-ADD-ON/wiki/%E3%83%90%E3%82%B0%E4%B8%80%E8%A6%A7)
 
 ### マインクラフト対応バージョン
 v1.21.120～<br>

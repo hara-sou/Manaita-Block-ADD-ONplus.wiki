@@ -1,5 +1,7 @@
+![manaita-block-addon-plus-a0230e51](https://github.com/user-attachments/assets/ebf43be0-6171-4a06-8b12-a7d08a5a09ac)
 当アドオンをダウンロードしていただきありがとうございます<br>
-このアドオンはjava版のManaita PlusやClickManaitaなどのまな板MODの一部機能を統合版で再現し、オリジナルアイテムを追加したアドオンとなっています
+このアドオンは
+java版のManaita PlusやClickManaitaなどのまな板MODの一部機能を統合版で再現し、オリジナルアイテムを追加したアドオンとなっています
 
 ## 注意事項
 * 自作発言,二次配布は行わないでください
